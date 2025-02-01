@@ -61,7 +61,7 @@ Menyimpan transaksi pengembalian.
 - ✅ Buat index pada kolom pencarian seperti `kode_buku` dan `nomor_anggota` agar lebih cepat.
 - ✅ Gunakan constraint untuk mencegah input data duplikat.
 
-# Urutan Implementasi Trigger Database
+# 🛢️ Urutan Implementasi Trigger Database
 
 ### 1. 📚 **Trigger untuk Mengurangi Stok Buku Ketika Peminjaman**
 **Deskripsi:**
