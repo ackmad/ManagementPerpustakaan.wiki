@@ -1,12 +1,24 @@
 ## 🎯 Tanggung Jawab:
 - Membuat logika sistem untuk setiap fitur perpustakaan.
-- Menghubungkan sistem dengan database melalui JDBC.
 - Memastikan proses peminjaman, pengembalian, dan perhitungan denda berjalan sesuai aturan.
 - Membuat fitur pencarian dan filtering data agar mudah digunakan.
 
 ---
 
 ## 🛠 Fitur yang Harus Dibuat oleh Backend
+
+### 📘 0. login
+**➡ Alur:**
+1. Admin Login sesuai dengan yang sudah di daftarkan oleh database administrator.
+2. Admin masuk ke halaman dashboard.
+
+**➡ Fitur yang perlu dibuat:**
+- ✅ Login sesuai dengan yang ada didatabase
+- ✅ Menampilkan daftar semua buku.
+- ✅ Validasi input (tidak boleh ada buku dengan kode yang sama).
+- ✅ Pencarian berdasarkan judul, kode buku, kategori, atau penulis.
+
+---
 
 ### 📘 1. Manajemen Buku
 **➡ Alur:**
