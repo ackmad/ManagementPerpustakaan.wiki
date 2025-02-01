@@ -1,5 +1,3 @@
-# 📌 Tugas Programmer Backend (Yanuar & Raka)
-
 ## 🎯 Tanggung Jawab:
 - Membuat logika sistem untuk setiap fitur perpustakaan.
 - Menghubungkan sistem dengan database melalui JDBC.
