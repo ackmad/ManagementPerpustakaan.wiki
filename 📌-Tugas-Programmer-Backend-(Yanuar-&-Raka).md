@@ -13,10 +13,7 @@
 2. Admin masuk ke halaman dashboard.
 
 **➡ Fitur yang perlu dibuat:**
-- ✅ Login sesuai dengan yang ada didatabase
-- ✅ Menampilkan daftar semua buku.
-- ✅ Validasi input (tidak boleh ada buku dengan kode yang sama).
-- ✅ Pencarian berdasarkan judul, kode buku, kategori, atau penulis.
+- ✅ Login sesuai dengan yang ada didatabase.
 
 ---
 
